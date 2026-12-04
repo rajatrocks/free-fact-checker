@@ -6,12 +6,12 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.freefactchecker.com/privacy.html</loc>
+    <loc>https://www.freefactchecker.com/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.freefactchecker.com/tos.html</loc>
+    <loc>https://www.freefactchecker.com/tos</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
